@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{4EE5EDA8-7183-4847-BB2A-97ACEEC25064}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureErase.Core", "src\SecureErase.Core\SecureErase.Core.csproj", "{485683B1-63CE-42D2-94D7-4C46ED4EC90F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureErase.Cli", "src\SecureErase.Cli\SecureErase.Cli.csproj", "{BE381469-2BCA-4B47-BC94-9EE907C842BD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureErase.Gui", "src\SecureErase.Gui\SecureErase.Gui.csproj", "{33648348-8BAC-40B6-993B-75BA5E5CBC67}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{D7F9EAA5-9A88-4E8E-835D-64810D4DB397}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureErase.Tests", "tests\SecureErase.Tests\SecureErase.Tests.csproj", "{EF3D3AF5-24CB-4A55-A1EE-1A02D15F2E30}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{485683B1-63CE-42D2-94D7-4C46ED4EC90F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{485683B1-63CE-42D2-94D7-4C46ED4EC90F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{485683B1-63CE-42D2-94D7-4C46ED4EC90F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{485683B1-63CE-42D2-94D7-4C46ED4EC90F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE381469-2BCA-4B47-BC94-9EE907C842BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE381469-2BCA-4B47-BC94-9EE907C842BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE381469-2BCA-4B47-BC94-9EE907C842BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE381469-2BCA-4B47-BC94-9EE907C842BD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{33648348-8BAC-40B6-993B-75BA5E5CBC67}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33648348-8BAC-40B6-993B-75BA5E5CBC67}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33648348-8BAC-40B6-993B-75BA5E5CBC67}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33648348-8BAC-40B6-993B-75BA5E5CBC67}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF3D3AF5-24CB-4A55-A1EE-1A02D15F2E30}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF3D3AF5-24CB-4A55-A1EE-1A02D15F2E30}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF3D3AF5-24CB-4A55-A1EE-1A02D15F2E30}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF3D3AF5-24CB-4A55-A1EE-1A02D15F2E30}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{485683B1-63CE-42D2-94D7-4C46ED4EC90F} = {4EE5EDA8-7183-4847-BB2A-97ACEEC25064}
+		{BE381469-2BCA-4B47-BC94-9EE907C842BD} = {4EE5EDA8-7183-4847-BB2A-97ACEEC25064}
+		{33648348-8BAC-40B6-993B-75BA5E5CBC67} = {4EE5EDA8-7183-4847-BB2A-97ACEEC25064}
+		{EF3D3AF5-24CB-4A55-A1EE-1A02D15F2E30} = {D7F9EAA5-9A88-4E8E-835D-64810D4DB397}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>SecureErase.Cli</RootNamespace>
+    <AssemblyName>secure-erase</AssemblyName>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="SecureErase.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SecureErase.Core\SecureErase.Core.csproj" />
+  </ItemGroup>
+</Project>
