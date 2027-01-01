@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- Platform-neutral TFM on purpose: the engine and its tests run on Linux.
+         P/Invoke code under Windows/ must only execute when OperatingSystem.IsWindows(). -->
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>SecureErase.Core</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Native struct layouts and IOCTL codes are asserted by tests/SecureErase.Tests/Windows/StructLayoutTests.cs. -->
+    <InternalsVisibleTo Include="SecureErase.Tests" />
+  </ItemGroup>
+</Project>

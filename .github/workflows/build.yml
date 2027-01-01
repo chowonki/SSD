@@ -1,0 +1,43 @@
+name: build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Build
+        run: dotnet build SecureErase.sln -c Release
+
+      - name: Test
+        run: dotnet test SecureErase.sln -c Release --no-build
+
+      - name: Publish
+        shell: pwsh
+        run: ./build.ps1 -SkipTests
+
+      - name: Upload CLI
+        uses: actions/upload-artifact@v4
+        with:
+          name: secure-erase-cli-win-x64
+          path: publish/cli/secure-erase.exe
+          if-no-files-found: error
+
+      - name: Upload GUI
+        uses: actions/upload-artifact@v4
+        with:
+          name: SecureErase-gui-win-x64
+          path: publish/gui/SecureErase.exe
+          if-no-files-found: error
